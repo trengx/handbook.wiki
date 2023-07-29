@@ -1,3 +1,3 @@
 ### Introduction
 ### Company
-* About Trengx
+* [About Trengx](https://github.com/trengx/handbook/wiki/About-Trengx)
