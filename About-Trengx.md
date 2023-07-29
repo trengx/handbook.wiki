@@ -10,6 +10,9 @@ Since our inception, we have held firm to the principles of remote work, open so
 ### People First
 At Trengx, we place human beings at the heart of all our endeavors, prioritizing their well-being and prosperity above mere profit or technological advancement. Our ultimate purpose is to enrich the lives of all individuals, without discrimination, by delivering exceptional value that transcends barriers and uplifts humanity as a whole.
 
+### Results with Purpose
+Driven by a sense of purpose, we operate with urgency and a relentless bias for action, ensuring our promises are not just fulfilled, but exceed expectations for our team, customers, users, and valued investors.
+
 ### Customer Centric 
 Our heartbeat resonates with the pulse of our customers. We start with them, immerse ourselves in their world, earning their trust, and obsessing over their delight, going above and beyond to exceed their dreams.
 
@@ -18,9 +21,6 @@ We hold the mantle of ownership, thinking beyond the horizon, acting with the ho
 
 ### Synergistic Collaboration
 We harness the power of synergy, promoting positive intent, expressing gratitude, and providing timely feedback to amplify the collective intelligence of our team.
-
-### Results with Purpose
-Driven by a sense of purpose, we operate with urgency and a relentless bias for action, ensuring our promises are not just fulfilled, but exceed expectations for our team, customers, users, and valued investors.
 
 ### Iterative Innovators
 Embracing the art of iteration, we focus on delivering the smallest viable and valuable components, constantly evolving based on insightful feedback, ensuring we stay ahead of the curve.
