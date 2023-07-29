@@ -20,9 +20,6 @@ Driven by a sense of purpose, we operate with urgency and a relentless bias for 
 ### Iterative Innovators
 Embracing the art of iteration, we focus on delivering the smallest viable and valuable components, constantly evolving based on insightful feedback, ensuring we stay ahead of the curve.
 
-### Efficient Elevation
-With a quest for efficiency, we select straightforward solutions while meticulously documenting our journey, propelling us to make significant strides on crucial initiatives swiftly and seamlessly.
-
 ### Embrace Diversity, Empower Belonging
 We create a tapestry of diversity, inclusion, and belonging, fostering an environment where individuals from all walks of life can thrive, share their unique perspectives, and feel genuinely valued.
 
