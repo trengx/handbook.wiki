@@ -3,7 +3,7 @@ We are the driving force behind Trengx, a revolutionary approach to implementing
 
 Since our inception, we have held firm to the principles of remote work, open source, and continuous iteration. Every day, we collaborate with the Trengx community, delivering state-of-the-art solutions every month to assist our users to focus on their core applications and not on the complexities of underlying technology.
 
-## Values
+What We Value
 
 ### Customer-Centric 
 Our heartbeat resonates with the pulse of our customers. We start with them, immerse ourselves in their world, earning their trust, and obsessing over their delight, going above and beyond to exceed their dreams.
