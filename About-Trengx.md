@@ -26,6 +26,8 @@ With a quest for efficiency, we select straightforward solutions while meticulou
 ### Embrace Diversity, Empower Belonging
 We create a tapestry of diversity, inclusion, and belonging, fostering an environment where individuals from all walks of life can thrive, share their unique perspectives, and feel genuinely valued.
 
-### Transparency Unleashed: Our foundation rests on the bedrock of transparency, where openness flows like a river, from our public company handbook to sharing our technological prowess with the world, empowering collaboration and progress.
+### Transparency Unleashed
+Our foundation rests on the bedrock of transparency, where openness flows like a river, from our public company handbook to sharing our technological prowess with the world, empowering collaboration and progress.
 
-### Standards of Excellence: The pursuit of greatness is etched into our DNA. Relentlessly raising the bar, we cultivate a culture of perfection, where quality is the ultimate virtue, defects are eradicated, and problems are vanquished, never to resurface.
+### Standards of Excellence
+The pursuit of greatness is etched into our DNA. Relentlessly raising the bar, we cultivate a culture of perfection, where quality is the ultimate virtue, defects are eradicated, and problems are vanquished, never to resurface.
