@@ -4,7 +4,7 @@ We are the driving force behind Trengx, a revolutionary approach to implementing
 Since our inception, we have held firm to the principles of remote work, open source, and continuous iteration. Every day, we collaborate with the Trengx community, delivering state-of-the-art solutions every month to assist our users to focus on their core applications and not on the complexities of underlying technology.
 
 ## Our Values
-### Collaboration
+### Synergy
 We encourage synergy within our team, promoting positive intent, gratitude, and timely feedback.
 ### Results
 We operate with a sense of urgency and bias for action, delivering on our promises to our team, customers, users, and investors.
