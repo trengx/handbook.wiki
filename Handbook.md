@@ -1,4 +1,4 @@
-# Introduction
-# Company
+### Introduction
+### Company
 * About Trengx
 
