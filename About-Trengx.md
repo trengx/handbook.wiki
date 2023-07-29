@@ -7,7 +7,10 @@ Since our inception, we have held firm to the principles of remote work, open so
 
 ## What We Value
 
-### Customer-Centric 
+### People First
+At Trengx, we place human beings at the heart of all our endeavors, prioritizing their well-being and prosperity above mere profit or technological advancement. Our ultimate purpose is to enrich the lives of all individuals, without discrimination, by delivering exceptional value that transcends barriers and uplifts humanity as a whole.
+
+### Customer Centric 
 Our heartbeat resonates with the pulse of our customers. We start with them, immerse ourselves in their world, earning their trust, and obsessing over their delight, going above and beyond to exceed their dreams.
 
 ### Ownership Amplified
